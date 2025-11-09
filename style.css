@@ -1,0 +1,57 @@
+/*variables de css*/
+:root{
+    --color-principal: black;
+    --letra-titulos: 1.2 rem;
+    --letra-normal:1rem;
+    --padding: 20px;
+    --btn-padding-v: 8px;
+}
+
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+button{
+    padding: var(--btn-padding-v) 10px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+#contenedor-principal{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0;
+}
+.div-informacion,
+.div-imagen{
+    padding: var(--padding)
+}
+.div-informacion{
+    width: 50%;
+}
+
+.div-imagen{
+    max-width: 40vw;
+}
+.div-imagen img{
+    max-width: 70%;
+}
+.hide{
+    display: none;
+}
+.resaltado:hover{
+    text-shadow: 1px 1px 2px lime;
+}
+.dark-theme{
+    color: white;
+    background: rgb(17, 17, 17);
+    
+}
+#lista-habilidades li:hover{
+    cursor: pointer;
+
+}
